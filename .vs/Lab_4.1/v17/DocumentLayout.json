@@ -1,0 +1,398 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0432\u043F\\lab_4.2_json\\viewmodel\\personviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:viewmodel\\personviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\datamodels\\persondata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:datamodels\\persondata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\datamodels\\roledata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:datamodels\\roledata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\viewmodel\\roleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:viewmodel\\roleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\view\\windownewemployee.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:view\\windownewemployee.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\model\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:model\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\model\\persondpo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:model\\persondpo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\model\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:model\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\view\\windowemployee.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:view\\windowemployee.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\view\\windowemployee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:view\\windowemployee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\view\\windownewemployee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:view\\windownewemployee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\view\\windowrole.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:view\\windowrole.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.2Demo.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\annotations\\inotifypropertychangedinvocatorattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.2Demo.csproj|solutionrelative:annotations\\inotifypropertychangedinvocatorattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.1\\ViewModel\\PersonViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\helper\\findperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:helper\\findperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\helper\\findrole1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:helper\\findrole1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\view\\windowrole.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:view\\windowrole.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\helper\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:helper\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\view\\windownewrole.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:view\\windownewrole.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\view\\windownewrole.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:view\\windownewrole.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA5FBFE-8B0C-4154-898E-4FBACD38F612}|Lab_4.1.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersonViewModel.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\ViewModel\\PersonViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\PersonViewModel.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\ViewModel\\PersonViewModel.cs",
+              "RelativeToolTip": "ViewModel\\PersonViewModel.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAwLUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T12:32:06.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PersonData.json",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\DataModels\\PersonData.json",
+              "RelativeDocumentMoniker": "DataModels\\PersonData.json",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\DataModels\\PersonData.json",
+              "RelativeToolTip": "DataModels\\PersonData.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABOAgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-23T07:41:03.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoleData.json",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\DataModels\\RoleData.json",
+              "RelativeDocumentMoniker": "DataModels\\RoleData.json",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\DataModels\\RoleData.json",
+              "RelativeToolTip": "DataModels\\RoleData.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-23T07:40:29.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoleViewModel.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\ViewModel\\RoleViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\RoleViewModel.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\ViewModel\\RoleViewModel.cs",
+              "RelativeToolTip": "ViewModel\\RoleViewModel.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAACAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T12:32:29.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Model\\Role.cs",
+              "RelativeDocumentMoniker": "Model\\Role.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Model\\Role.cs",
+              "RelativeToolTip": "Model\\Role.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T12:24:48.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PersonDPO.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Model\\PersonDPO.cs",
+              "RelativeDocumentMoniker": "Model\\PersonDPO.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Model\\PersonDPO.cs",
+              "RelativeToolTip": "Model\\PersonDPO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T20:28:39.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Model\\Person.cs",
+              "RelativeDocumentMoniker": "Model\\Person.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Model\\Person.cs",
+              "RelativeToolTip": "Model\\Person.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T12:24:38.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-02T10:09:51.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WindowNewEmployee.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowNewEmployee.xaml.cs",
+              "RelativeDocumentMoniker": "View\\WindowNewEmployee.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowNewEmployee.xaml.cs",
+              "RelativeToolTip": "View\\WindowNewEmployee.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:07:55.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WindowEmployee.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowEmployee.xaml.cs",
+              "RelativeDocumentMoniker": "View\\WindowEmployee.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowEmployee.xaml.cs",
+              "RelativeToolTip": "View\\WindowEmployee.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T12:48:05.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WindowEmployee.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowEmployee.xaml",
+              "RelativeDocumentMoniker": "View\\WindowEmployee.xaml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowEmployee.xaml",
+              "RelativeToolTip": "View\\WindowEmployee.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T12:36:16.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WindowNewEmployee.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowNewEmployee.xaml",
+              "RelativeDocumentMoniker": "View\\WindowNewEmployee.xaml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowNewEmployee.xaml",
+              "RelativeToolTip": "View\\WindowNewEmployee.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-23T07:07:24.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WindowRole.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowRole.xaml.cs",
+              "RelativeDocumentMoniker": "View\\WindowRole.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowRole.xaml.cs",
+              "RelativeToolTip": "View\\WindowRole.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T06:56:33.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "INotifyPropertyChangedInvocatorAttribute.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Annotations\\INotifyPropertyChangedInvocatorAttribute.cs",
+              "RelativeDocumentMoniker": "Annotations\\INotifyPropertyChangedInvocatorAttribute.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Annotations\\INotifyPropertyChangedInvocatorAttribute.cs",
+              "RelativeToolTip": "Annotations\\INotifyPropertyChangedInvocatorAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T07:22:48.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PersonViewModel.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.1\\ViewModel\\PersonViewModel.cs",
+              "RelativeDocumentMoniker": "..\\Lab_4.1\\ViewModel\\PersonViewModel.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.1\\ViewModel\\PersonViewModel.cs",
+              "RelativeToolTip": "..\\Lab_4.1\\ViewModel\\PersonViewModel.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAABRwJ4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T09:45:35.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FindPerson.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Helper\\FindPerson.cs",
+              "RelativeDocumentMoniker": "Helper\\FindPerson.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Helper\\FindPerson.cs",
+              "RelativeToolTip": "Helper\\FindPerson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:18:08.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FindRole1.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Helper\\FindRole1.cs",
+              "RelativeDocumentMoniker": "Helper\\FindRole1.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Helper\\FindRole1.cs",
+              "RelativeToolTip": "Helper\\FindRole1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T19:46:04.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Helper\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Helper\\RelayCommand.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\Helper\\RelayCommand.cs",
+              "RelativeToolTip": "Helper\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T10:01:54.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T12:22:47.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WindowNewRole.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowNewRole.xaml",
+              "RelativeDocumentMoniker": "View\\WindowNewRole.xaml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowNewRole.xaml",
+              "RelativeToolTip": "View\\WindowNewRole.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-02T10:24:21.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WindowRole.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowRole.xaml",
+              "RelativeDocumentMoniker": "View\\WindowRole.xaml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowRole.xaml",
+              "RelativeToolTip": "View\\WindowRole.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T12:36:36.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "WindowNewRole.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowNewRole.xaml.cs",
+              "RelativeDocumentMoniker": "View\\WindowNewRole.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\View\\WindowNewRole.xaml.cs",
+              "RelativeToolTip": "View\\WindowNewRole.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T10:42:30.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-21T19:39:54.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u041F\\Lab_4.2_JSON\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwCIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T12:22:47.68Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

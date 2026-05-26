@@ -1,0 +1,51 @@
+﻿<Window x:Class="Lab_4._1.View.WindowRole"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Справочник должностей" 
+        Height="450" 
+        Width="800">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Панель инструментов -->
+        <StackPanel Grid.Row="0" 
+                    Orientation="Horizontal" 
+                    Margin="0,0,0,10"
+                    HorizontalAlignment="Left">
+
+            <!-- Кнопка Добавить с привязкой команды -->
+            <Button Content="Добавить" Height="25" Margin="10,10,5,10"
+Command="{Binding AddRole}"/>
+
+
+            <Button Content="Редактировать" Height="25" Margin="10,10,5,10"
+Command="{Binding EditRole}"/>
+
+
+            <Button Content="Удалить" Height="25" Margin="10,10,5,10"
+Command="{Binding DeleteRole}"/>
+        </StackPanel>
+
+       
+        <ListView Grid.Row="1" 
+                  x:Name="lvRoles" 
+                  ItemsSource="{Binding ListRole}"
+                  Background="#FFD3CDCD"
+                  SelectedItem="{Binding SelectedRole, Mode=TwoWay}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Код" 
+                                    Width="50" 
+                                    DisplayMemberBinding="{Binding Id}"/>
+                    <GridViewColumn Header="Наименование должности" 
+                                    Width="300" 
+                                    DisplayMemberBinding="{Binding NameRole}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</Window>
